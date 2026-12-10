@@ -8,6 +8,50 @@ Além dos projetos práticos, também vou continuar minha formação por meio do
 
 ---
 
+## 🗂️ Índice dos arquivos
+
+### Projetos de prática (`Python/`)
+
+- [Calculadora](Python/calculadora.py)
+- [Conversor de Moedas](Python/conversor_de_moedas.py)
+- [Calculadora de Média Escolar](Python/calculadora_m%C3%A9dia_escolar.py)
+- [Caixa Eletrônico](Python/caixa_eletronico.py)
+- [Conversor de Temperatura](Python/conversor_de_temperatura.py)
+- [Calculadora de Área](Python/calculadora_de_area.py)
+- [Calculadora de Desconto](Python/calculadora_de_desconto.py)
+- [Sistema de Login](Python/sistema_de_login.py)
+- [Teste](Python/teste.py)
+
+### Desafios do Mundo 2 (`Mundo_2 - Curso_Guanabara/`)
+
+- [Desafio 36](Mundo_2%20-%20Curso_Guanabara/desafio_36.py)
+- [Desafio 37](Mundo_2%20-%20Curso_Guanabara/desafio_37.py)
+- [Desafio 38](Mundo_2%20-%20Curso_Guanabara/desafio_38.py)
+- [Desafio 39](Mundo_2%20-%20Curso_Guanabara/desafio_39.py)
+- [Desafio 40](Mundo_2%20-%20Curso_Guanabara/desafio_40.py)
+- [Desafio 41](Mundo_2%20-%20Curso_Guanabara/desafio_41.py)
+- [Desafio 42](Mundo_2%20-%20Curso_Guanabara/desafio_42.py)
+- [Desafio 43](Mundo_2%20-%20Curso_Guanabara/desafio_43.py)
+- [Desafio 44](Mundo_2%20-%20Curso_Guanabara/desafio_44.py)
+- [Desafio 45](Mundo_2%20-%20Curso_Guanabara/desafio_45.py)
+
+## ▶️ Como rodar
+
+Pré-requisito: Python 3 instalado. Na raiz do repositório, execute o arquivo desejado no terminal, por exemplo:
+
+```bash
+python3 Python/calculadora.py
+python3 "Mundo_2 - Curso_Guanabara/desafio_36.py"
+```
+
+Os programas rodam no terminal e pedem as entradas pelo teclado.
+
+## 📌 Status dos estudos
+
+Repositório de estudos em andamento: projetos de prática e desafios do Mundo 2 do Curso de Python do Gustavo Guanabara (Curso em Vídeo). O diário de evolução, os conceitos praticados e o roadmap completos estão registrados abaixo.
+
+---
+
 ## 📚 Projetos desenvolvidos
 
 ### ✅ 1. Calculadora
